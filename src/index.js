@@ -1,7 +1,11 @@
+import "bootstrap/dist/css/bootstrap.min.css";
+import "flatpickr/dist/flatpickr.min.css";
 import React from 'react';
 import ReactDOM from 'react-dom/client';
-import './index.css';
 import App from './App';
+import './assets/css/style.css';
+import './assets/js/script.js';
+
 import reportWebVitals from './reportWebVitals';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
